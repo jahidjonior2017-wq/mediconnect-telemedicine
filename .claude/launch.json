@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "MediConnect Backend (API)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["start"],
+      "cwd": "./backend",
+      "port": 3001
+    },
+    {
+      "name": "MediConnect Backend (Dev / Hot-reload)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "./backend",
+      "port": 3001
+    },
+    {
+      "name": "MediConnect Frontend (Static Server)",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", ".", "-p", "5500", "--no-clipboard"],
+      "cwd": ".",
+      "port": 5500
+    }
+  ]
+}
